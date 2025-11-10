@@ -1,0 +1,47 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Playwrite+MX+Guides&display=swap');
+div{
+    background: aqua;
+    width:400px;
+    height:400px;
+}
+div p{
+    color:red;
+}
+.first-div {
+    color:brown;
+    text-align: center;
+    text-decoration: line-through overline underline;
+    text-transform: lowercase;
+    border:5px solid indianred;
+    border-radius: 10px;
+    padding:5px 10px; /* top and bottom 5px and left and right 10px*/
+    margin: 10px;
+}
+#big-div{
+    background: lightcoral;
+}
+.one{
+    list-style: decimal-leading-zero;
+    font-style:italic; 
+    font-size: 20px;
+    font-family: "Playwrite MX Guides", cursive;
+    font-weight: 800;
+}
+.text-bk{
+    color:rgb(0, 128, 0);
+    text-align: right;
+    margin: 10px;
+    padding:5px;
+    border-left: 5px dashed blue;
+    border-right: 5px groove yellow;
+    border-top: 5px dotted crimson;
+    border-bottom: 5px ridge darkviolet;
+    border-radius: 5px;
+    color: rgba(0, 128, 0,0.2);
+}
+h2{
+    background: crimson;
+    unicode-bidi: bidi-override;
+    display: inline;  
+}
